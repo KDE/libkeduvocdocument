@@ -7,13 +7,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkdeedu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-04-08 20:37+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -56,7 +57,7 @@ msgstr "Leitnera kaste"
 #: keduvocdocument/keduvocdocument.cpp:172
 #, kde-format
 msgid "Cannot lock file %1"
-msgstr "Neizdevās slēgt datni „%1“"
+msgstr "Neizdevās bloķēt datni „%1“"
 
 #: keduvocdocument/keduvocdocument.cpp:220
 #, kde-format
@@ -66,7 +67,7 @@ msgstr "<qt>Neizdevās atvērt datni<br /><b>%1</b></qt>"
 #: keduvocdocument/keduvocdocument.cpp:228
 #, kde-format
 msgid "Cannot open tempfile %1"
-msgstr "Neizdevās atvērt veidni „%1“"
+msgstr "Neizdevās atvērt pagaidu datni „%1“"
 
 #: keduvocdocument/keduvocdocument.cpp:233
 #, kde-format
@@ -101,7 +102,7 @@ msgctxt ""
 "The name of the second, third ... language/column of vocabulary, if we have "
 "to guess it."
 msgid "Translation %1"
-msgstr "Tulkojums „%1“"
+msgstr "Tulkojums %1"
 
 #: keduvocdocument/keduvocdocument.cpp:816
 msgid "KDE Vocabulary Document"
@@ -140,7 +141,7 @@ msgstr "Kļūdas nav atrastas."
 #: keduvocdocument/keduvocdocument.cpp:845
 #, kde-format
 msgid "Invalid XML in document."
-msgstr "XML dokumentā ir nederīgs."
+msgstr "Dokumentā ir nederīgs XML."
 
 #: keduvocdocument/keduvocdocument.cpp:847
 #, kde-format
@@ -165,7 +166,7 @@ msgstr "Datne nav lasāma."
 #: keduvocdocument/keduvocdocument.cpp:855
 #, kde-format
 msgid "The file reader failed."
-msgstr "Datnes nolasīšana neizdevās"
+msgstr "Datnes nolasīšana neizdevās."
 
 #: keduvocdocument/keduvocdocument.cpp:857
 #, kde-format
@@ -175,12 +176,12 @@ msgstr "Datne neeksistē."
 #: keduvocdocument/keduvocdocument.cpp:859
 #, kde-format
 msgid "The file is locked by another process."
-msgstr "Datni ir slēdzis cits process."
+msgstr "Datni ir bloķējis cits process."
 
 #: keduvocdocument/keduvocdocument.cpp:861
 #, kde-format
 msgid "The lock file can't be created."
-msgstr "Neizdodas datni slēgt."
+msgstr "Neizdodas izveidot bloķēšanas datni."
 
 #: keduvocdocument/keduvocdocument.cpp:864
 #, kde-format
@@ -203,7 +204,7 @@ msgstr "Lietvārds"
 #, kde-format
 msgctxt "@item:inlistbox The grammatical type of a word"
 msgid "Name"
-msgstr "Nosaukums"
+msgstr "Īpašvārds"
 
 #: keduvocdocument/keduvockvtmlcompability.cpp:32
 #, kde-format
@@ -346,7 +347,7 @@ msgstr "Sieviešu"
 #, kde-format
 msgctxt "@item:inlistbox A subtype of the grammatical word type: Noun"
 msgid "Neutral"
-msgstr "Neitrāls"
+msgstr "Nekatrā"
 
 #: keduvocdocument/keduvockvtmlcompability.cpp:153
 #, kde-format
@@ -376,7 +377,7 @@ msgstr "Ilgstošā pagātne"
 #: keduvocdocument/keduvockvtmlcompability.cpp:158
 #, kde-format
 msgid "Past Participle"
-msgstr "Saliktā pagātne"
+msgstr "Pagātnes divdabis"
 
 #: keduvocdocument/keduvockvtmlcompability.cpp:159
 #, kde-format
@@ -399,7 +400,7 @@ msgstr "Lietvārds"
 #, kde-format
 msgctxt "The grammatical type of a word"
 msgid "Name"
-msgstr "Nosaukums"
+msgstr "Īpašvārds"
 
 #: keduvocdocument/keduvockvtmlcompability.cpp:202
 #, kde-format
@@ -458,7 +459,7 @@ msgstr "Jautājums"
 #: keduvocdocument/keduvoctext.h:16
 #, kde-format
 msgid "Not Practiced Yet"
-msgstr "Vēl nav mēģināts"
+msgstr "Vēl nav vingrināts"
 
 #: keduvocdocument/keduvoctext.h:19
 #, kde-format
